@@ -9,9 +9,22 @@
       "source": "/me",
       "destination": "/me/",
       "permanent": true
+    },
+    {
+      "source": "/gre-practice",
+      "destination": "/gre-practice/",
+      "permanent": true
     }
   ],
   "rewrites": [
+    {
+      "source": "/gre-practice/",
+      "destination": "https://gre-practice-five.vercel.app/"
+    },
+    {
+      "source": "/gre-practice/:path*",
+      "destination": "https://gre-practice-five.vercel.app/:path*"
+    },
     {
       "source": "/me/",
       "destination": "/index.html"

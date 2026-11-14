@@ -23,6 +23,8 @@ Live: https://meotomo.com/me/ · Blog: https://meotomo.com/me/blog/
 4. `git add -A && git commit -m "post: My post" && git push`
 5. `vercel deploy --prod` (git auto-deploy is not connected).
 
+`/gre-practice/*` is an external rewrite to the separate Vercel project `gre-practice` (https://gre-practice-five.vercel.app); deploy that project for GRE app changes.
+
 Generated files are committed. Edit the homepage in `templates/home.html`, styling in `assets/style.css`,
 page chrome in `build.py` (`layout()`). All internal links are relative so the site works under `/me/`
 (vercel.json rewrites `/me/*` → `/*`) and on the bare vercel.app domain.
