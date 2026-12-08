@@ -14,6 +14,11 @@
       "source": "/gre-practice",
       "destination": "/gre-practice/",
       "permanent": true
+    },
+    {
+      "source": "/doulingo-practice",
+      "destination": "/doulingo-practice/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -24,6 +29,14 @@
     {
       "source": "/gre-practice/:path*",
       "destination": "https://gre-practice-five.vercel.app/:path*"
+    },
+    {
+      "source": "/doulingo-practice/",
+      "destination": "https://doulingo-practice.vercel.app/"
+    },
+    {
+      "source": "/doulingo-practice/:path*",
+      "destination": "https://doulingo-practice.vercel.app/:path*"
     },
     {
       "source": "/me/",
