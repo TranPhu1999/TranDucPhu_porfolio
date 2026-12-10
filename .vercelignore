@@ -5,3 +5,4 @@ requirements.txt
 README.md
 .git/
 __pycache__/
+clue-notes/tests/
